@@ -25,5 +25,4 @@ You can deploy to Vercel or Netlify. For example with Vercel:
 1. Install Vercel CLI `npm i -g vercel`
 2. Run `vercel` and follow prompts.
 
-Note: I cannot deploy the app for you from here. Follow above steps to deploy.
 
